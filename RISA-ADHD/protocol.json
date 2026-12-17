@@ -1,0 +1,298 @@
+{
+  "version": "0.0.7",
+  "schemaVersion": "0.0.2",
+  "name": "RISA-ADHD",
+  "healthIssues": "",
+  "protocols": [
+    {
+      "name": "EMA + Night Report",
+      "showIntroduction": true,
+      "questionnaire": {
+        "repository": "https://raw.githubusercontent.com/cristinamartinas/brisa-radar-protocols-questionnaires/master/questionnaires/",
+        "name": "ema_last_night",
+        "avsc": "questionnaire"
+      },
+      "startText": {
+        "en": "How are you feeling right now?",
+        "nl": "Hoe voel je je op dit moment?"
+      },
+      "endText": {
+        "en": "Thank you for your report!",
+        "nl": "Bedankt voor je rapportage!"
+      },
+      "warn": {},
+      "estimatedCompletionTime": 2,
+      "protocol": {
+        "repeatProtocol": {
+          "unit": "day",
+          "amount": 2
+        },
+        "repeatQuestionnaire": {
+          "unit": "min",
+          "unitsFromZero": [
+            480
+          ]
+        },
+        "reminders": [
+          {
+            "offset": {
+              "unit": "min",
+              "amount": 600
+            },
+            "notification": {
+              "title": {
+                "en": "In Bloei: your check-in closes at 20:00",
+                "nl": "In Bloei: je check-in sluit om 20:00 uur"
+              },
+              "text": {
+                "en": "Only 2 hours left. Sharing how you're doing and completing your report for last night takes 2 minutes.",
+                "nl": "Nog maar 2 uur. Laten weten hoe het met je gaat en je rapportage van afgelopen nacht invullen duurt 2 minuten."
+              }
+            }
+          }
+        ],
+        "completionWindow": {
+          "unit": "hour",
+          "amount": 12
+        },
+        "notification": {
+          "title": {
+            "en": "In Bloei: your check-in is ready",
+            "nl": "In Bloei: je check-in staat klaar"
+          },
+          "text": {
+            "en": "Share how you're doing and fill in your report for last night.",
+            "nl": "Laat weten hoe het met je gaat en vul je rapportage van afgelopen nacht in."
+          }
+        }
+      }
+    },
+    {
+      "name": "Night Report",
+      "showIntroduction": false,
+      "questionnaire": {
+        "repository": "https://raw.githubusercontent.com/cristinamartinas/brisa-radar-protocols-questionnaires/master/questionnaires/",
+        "name": "last_night",
+        "avsc": "questionnaire"
+      },
+      "startText": {
+        "en": "",
+        "nl": ""
+      },
+      "endText": {
+        "en": "Thank you for your report!",
+        "nl": "Bedankt voor je rapportage!"
+      },
+      "warn": {},
+      "estimatedCompletionTime": 1,
+      "protocol": {
+        "repeatProtocol": {
+          "unit": "day",
+          "amount": 2
+        },
+        "repeatQuestionnaire": {
+          "unit": "min",
+          "unitsFromZero": [
+            1920
+          ]
+        },
+        "reminders": [
+          {
+            "offset": {
+              "unit": "min",
+              "amount": 600
+            },
+            "notification": {
+              "title": {
+                "en": "In Bloei: last chance for your report for last night",
+                "nl": "In Bloei: laatste kans voor je rapportage van afgelopen nacht"
+              },
+              "text": {
+                "en": "Only 2 hours left. Don't forget to fill in your report for last night, even if you didn't consume anything.",
+                "nl": "Nog maar 2 uur. Vergeet je rapportage van afgelopen nacht niet in te vullen, ook als je niets hebt geconsumeerd."
+              }
+            }
+          }
+        ],
+        "completionWindow": {
+          "unit": "hour",
+          "amount": 12
+        },
+        "notification": {
+          "title": {
+            "en": "In Bloei: your report for last night is ready",
+            "nl": "In Bloei: je rapportage van afgelopen nacht staat klaar"
+          },
+          "text": {
+            "en": "Time to complete your report for last night, even if there is nothing to report.",
+            "nl": "Tijd om je rapportage van afgelopen nacht in te vullen, ook als er niets te melden is."
+          }
+        }
+      }
+    },
+    {
+      "name": "Day Report",
+      "showIntroduction": false,
+      "questionnaire": {
+        "repository": "https://raw.githubusercontent.com/cristinamartinas/brisa-radar-protocols-questionnaires/master/questionnaires/",
+        "name": "last_day",
+        "avsc": "questionnaire"
+      },
+      "startText": {
+        "en": "",
+        "nl": ""
+      },
+      "endText": {
+        "en": "Thank you for your report!",
+        "nl": "Bedankt voor je rapportage!"
+      },
+      "warn": {},
+      "estimatedCompletionTime": 1,
+      "protocol": {
+        "repeatProtocol": {
+          "unit": "day",
+          "amount": 2
+        },
+        "repeatQuestionnaire": {
+          "unit": "min",
+          "unitsFromZero": [
+            1200
+          ]
+        },
+        "reminders": [
+          {
+            "offset": {
+              "unit": "min",
+              "amount": 120
+            },
+            "notification": {
+              "title": {
+                "en": "In Bloei: your report for today is still open",
+                "nl": "In Bloei: je rapportage van vandaag staat nog open"
+              },
+              "text": {
+                "en": "Your report for today is open until 08:00 tomorrow. It only takes 1 minute.",
+                "nl": "Je rapportage van vandaag staat nog open tot morgen om 08:00 uur. Invullen duurt maar 1 minuut."
+              }
+            }
+          }
+        ],
+        "completionWindow": {
+          "unit": "hour",
+          "amount": 12
+        },
+        "notification": {
+          "title": {
+            "en": "In Bloei: your report for today is ready",
+            "nl": "In Bloei: je rapportage van vandaag staat klaar"
+          },
+          "text": {
+            "en": "Time to complete your report for today, even if you didn't consume anything.",
+            "nl": "Tijd om je rapportage van vandaag in te vullen, ook als je niets hebt geconsumeerd."
+          }
+        }
+      }
+    },
+    {
+      "name": "Day Report + EMA",
+      "showIntroduction": true,
+      "questionnaire": {
+        "repository": "https://raw.githubusercontent.com/cristinamartinas/brisa-radar-protocols-questionnaires/master/questionnaires/",
+        "name": "last_day_ema",
+        "avsc": "questionnaire"
+      },
+      "startText": {
+        "en": "How are you feeling right now?",
+        "nl": "Hoe voel je je op dit moment?"
+      },
+      "endText": {
+        "en": "Thank you for your report!",
+        "nl": "Bedankt voor je rapportage!"
+      },
+      "warn": {},
+      "estimatedCompletionTime": 2,
+      "protocol": {
+        "repeatProtocol": {
+          "unit": "day",
+          "amount": 2
+        },
+        "repeatQuestionnaire": {
+          "unit": "min",
+          "unitsFromZero": [
+            2640
+          ]
+        },
+        "reminders": [
+          {
+            "offset": {
+              "unit": "min",
+              "amount": 120
+            },
+            "notification": {
+              "title": {
+                "en": "In Bloei: your check-in is still open",
+                "nl": "In Bloei: je check-in staat nog open"
+              },
+              "text": {
+                "en": "Sharing how you're doing and completing your report for today takes 2 minutes. You can fill it in until 08:00 tomorrow.",
+                "nl": "Laten weten hoe het met je gaat en je rapportage van vandaag invullen duurt 2 minuten. Je kunt hem invullen tot morgen 8:00 uur."
+              }
+            }
+          }
+        ],
+        "completionWindow": {
+          "unit": "hour",
+          "amount": 12
+        },
+        "notification": {
+          "title": {
+            "en": "In Bloei: your check-in is ready",
+            "nl": "In Bloei: je check-in staat klaar"
+          },
+          "text": {
+            "en": "Share how you're doing and fill in your report for today.",
+            "nl": "Laat weten hoe het met je gaat en vul je rapportage van vandaag in."
+          }
+        }
+      }
+    },
+    {
+      "name": "Additional Report",
+      "type": "on_demand",
+      "showIntroduction": false,
+      "questionnaire": {
+        "repository": "https://raw.githubusercontent.com/cristinamartinas/brisa-radar-protocols-questionnaires/master/questionnaires/",
+        "name": "additional_report",
+        "avsc": "questionnaire"
+      },
+      "startText": {
+        "en": "Additional reporting",
+        "nl": "Aanvullende rapportage"
+      },
+      "endText": {
+        "en": "Thank you for your additional report!",
+        "nl": "Bedankt voor je aanvullende rapportage!"
+      },
+      "warn": {},
+      "estimatedCompletionTime": 1,
+      "protocol": {
+        "onDemandProtocol": {},
+        "repeatProtocol": {
+          "unit": "day",
+          "amount": 1
+        },
+        "repeatQuestionnaire": {
+          "unit": "min",
+          "unitsFromZero": [
+            0
+          ]
+        },
+        "reminders": [],
+        "completionWindow": {
+          "unit": "day",
+          "amount": 1
+        }
+      }
+    }
+  ]
+}
